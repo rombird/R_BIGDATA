@@ -57,7 +57,7 @@ pie(jeju_exam$sum, init.angle = -90, radius = 1, labels=jeju_exam$country)
 # ggmap(get_goolemap())
 install.packages('ggmap')
 library(ggmap)
-register_google(key='AIzaSyBBxqVByCSgMga2-Rt4b-ssmapTp0mAh1c') # 구글키등록
+register_google(key='') # 구글키등록
 
 addr <- c("제주시 용두암길 15",  "서귀포시 성산읍 성산리",
           "서귀포시 동홍동 299-3", "제주시 한경면 고산리 125")
